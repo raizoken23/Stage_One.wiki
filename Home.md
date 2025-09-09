@@ -146,5 +146,5 @@ Thumbs.db
 
 ## VII. License & Attribution
 
-> *Select a license consistent with your goals (e.g., Apache‑2.0 for permissive collaboration).*
+> made by a team of 3 humans , some moron, his amazing wife, and a guy named kousaki and a bunch of AI on various PCs*
 > *Attribution to The Brotherhood and Project Citadel is appreciated in derived works.*
