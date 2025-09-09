@@ -104,7 +104,7 @@ git init
 git add .
 git commit -m "chore: init The Brotherhood mission + Citadel scaffolding"
 # then add your self‑hosted GitLab remote
-# git remote add origin https://<your-domain>/<group>/citadel-core.git
+# git remote add origin https://citadel-nexus.app
 # git push -u origin main
 ```
 
